@@ -1,0 +1,57 @@
+<html>
+    <head>
+        <title>top</title>
+        <style>
+            body{
+                height:100%;
+                margin:0;
+                overflow:hidden;
+                font-family:Arial, Helvetica, sans-serif;
+                margin: 10px;
+                background-color:rgb(231, 190, 126);
+                animation: slideIn 0.8s ease-out;
+            }
+            @keyframes slideIn{
+                from{
+                    opacity:0;
+                    transform: translateY(-30px);
+                }
+                to{
+                    opacity:1;
+                    tranform: translateY(0);
+                }
+            }
+            .accessory{
+                border:3px black;
+                border-radius:50%;
+                
+            }
+            .hover-text{
+                max-width: 260px;
+                height: 60px;
+                display: inline-block;
+                padding: 12px 16px;
+                background: rgb(137, 236, 254);
+                color: #0c0c0c;
+
+                transform: translateY(-6px);
+                text-shadow:0 4px 6px rgba(0,0,0,0.5);
+                box-sizing:border-box;
+                word-wrap:break-word;
+                text-align: center;
+                box-shadow:0 8px 20px rgba(0,0,0,0.4);
+                border-radius: 8px;
+                
+            }
+            .center{
+                text-align:center;
+            }
+        </style>
+
+    </head>
+    <body>
+        <div class = "center">
+        <h1 class = "hover-text"><center><u>My portfolio</u><img src ="top.png" align = "left" height = "120%" width = "5%" class = "accessory"></center></h1>
+       </div>
+    </body>
+</html>
