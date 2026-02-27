@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 15px;
+            animation: slideIn 0.8s ease-out;
+            background-color: rgb(231, 190, 126);
+            font-display: block;
+        }
+        @keyframes slideIn {
+            from{
+                opacity:0;
+                transform:translateX(-30px);
+            }
+            to{
+                opacity:1;
+                transform:translateX(0);
+            }
+        }
+
+        .profile-pic {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 3px solid black;
+            object-fit: cover;
+            margin-bottom: 15px;
+
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.7);
+        }
+        .profile-pic:hover{
+            tranform: translateY(-8px) scale(1.05);
+            box-shadow: 0 25px 40px rgba(0, 0 , 0,0.8);
+        }
+        .details {
+            text-align: left;
+            font-size: 16px;
+        }
+
+        .details p {
+            margin: 10px 0;
+        }
+
+        .details a {
+            color: blue;
+            text-decoration: none;
+        }
+        
+    </style>
+</head>
+
+<body>
+
+    
+    <img src="profile.jpeg" alt="Profile Picture" class="profile-pic">
+
+    
+    <div class="details">
+        <p><strong><u>Name:</u></strong> Aachman Dwivedi</p>
+        <p><strong><u>College:</u></strong> VIT University, Vellore</p>
+        <p><strong><u>Registration No:</u></strong> 24BCI0207</p>
+        <p><strong><u>Phone:</u></strong> +91 8218134913</p>
+
+        <p><strong><u>College Email:</u></strong><br>
+        aachman.dwivedi2024@vitstudent.ac.in</p>
+
+        <p><strong><u>Personal Email:</u></strong><br>
+        aachman@gmail.com</p>
+
+        <p><strong><u>LinkedIn:</u></strong><br>
+        <a href="https://linkedin.com/in/aachman_dwivedi" target="_blank">
+            linkedin.com/in/aachman_dwivedi
+        </a></p>
+
+        <p><strong><u>GitHub:</u></strong><br>
+        <a href="https://github.com/AD-H" target="_blank">
+            github.com/AD-H
+        </a></p>
+
+        <p><strong><u>LeetCode:</u></strong><br>
+        <a href="https://leetcode.com/u/Ad_kd05/" target="_blank">
+            leetcode.com/Ad-kd05
+        </a></p>
+    </div>
+
+</body>
+</html>
